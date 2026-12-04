@@ -1,0 +1,20 @@
+{
+  "name": "cacheout",
+  "package": "cacheout",
+  "version": "1.0.0",
+  "title": "مكتبة cacheout — مكتبة cacheout للغة APL للغة APL",
+  "description": "مكتبة cacheout للغة APL. كلمات عربية للغة APL تلف حزمة cacheout.",
+  "entry": "cacheout_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cacheout"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cacheout"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cacheout"
+}
